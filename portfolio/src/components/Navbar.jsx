@@ -10,6 +10,7 @@ function Navbar() {
             <Link to="/project">Project</Link>
             <Link to="/education">Education</Link>
             <Link to="/skill">Skill</Link>
+            
         </nav>
     </div>
   )
